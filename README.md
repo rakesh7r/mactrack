@@ -21,3 +21,5 @@ See the [guide](MacTrack.md) for permissions, compatibility, and diagnostics.
 ## Website
 
 Open [website/index.html](website/index.html) locally to try the public page. The standalone [gesture playground](index.html) works offline. On Apple silicon, run `./package-website.sh` to test the app and regenerate the DMG and checksum in `website/`.
+
+Cloudflare Pages serves the `website/` directory from the `main` branch. The DMG and checksum are committed together so the static site can serve the release without a macOS build on Cloudflare.
