@@ -1,0 +1,58 @@
+body { background: #fff; color: #19191f }
+header { border: none }
+.bar { height: 80px }
+a { color: inherit; text-decoration: none }
+.utility a { color: #4d4d57; font-weight: 500; font-size: 14px }
+.utility a:hover, footer a:hover { color: #6741c6 }
+.hero { text-align: center; margin: clamp(32px,5vh,64px) auto 30px }
+.hero h1 { font-size: clamp(40px,5.65vw,78px); line-height: 1.09; font-weight: 650; letter-spacing: -.056em; text-wrap: balance }
+.hero em { color: #7150cb; font-family: Georgia,serif; font-weight: 400; letter-spacing: -.048em }
+.hero p { max-width: 580px; margin: 17px auto 24px; color: #64646e; font-size: clamp(17px,1.55vw,20px); line-height: 1.48; letter-spacing: -.017em; text-wrap: balance }
+.download { display: inline-flex; align-items: center; gap: 10px; border-radius: 15px; background: linear-gradient(#303036,#18181d); color: white; padding: 15px 23px; font-size: 17px; font-weight: 550; letter-spacing: -.02em; box-shadow: inset 0 1px 1px #ffffff40, 0 2px 4px #15152520,0 6px 12px #15152513; transition: transform .2s }
+.download:hover { transform: translateY(-2px) }
+.download .i { width: 21px; height: 21px }
+.hero small { display: block; margin-top: 12px; color: #696972; font-size: 13px }
+.hero small a, footer a, .info a { text-decoration: underline; text-underline-offset: 3px }
+.panel { border: 0; box-shadow: none; overflow: visible }
+.stage { --pad: min(54%,540px); padding: 36px 0 44px; background: radial-gradient(ellipse at 33% 55%,#fff2db99,transparent 48%), radial-gradient(ellipse at 67% 55%,#e5efffcc,transparent 49%) }
+.stage:before { pointer-events: none; opacity: .7; mask-image: radial-gradient(ellipse closest-side,#000 62%,transparent 100%); inset: -7% -3% }
+.intro { margin: 0 auto 27px; position: static; display: flex; justify-content: center; gap: 22px }
+.actions { position: static; gap: 18px }
+.actions .primary { background: #f2effc; color: #603cac; box-shadow: none; min-height: 36px; padding: 0 13px }
+.actions .primary:hover { background: #e6dffa }
+.actions .primary span { display: inline }
+.intro .reset { color: #545460 }
+.guide { border-bottom: 1px solid var(--line) }
+.info { max-width: 730px; margin: 76px auto 86px }
+.info h2 { font-size: clamp(28px,4vw,40px); letter-spacing: -.05em; line-height: 1.15; margin-bottom: 28px }
+details { border-top: 1px solid var(--line); padding: 20px 0 }
+details:last-child { border-bottom: 1px solid var(--line) }
+summary { font-weight: 550; font-size: 18px; letter-spacing: -.02em; cursor: pointer; display: flex; justify-content: space-between; gap: 15px; list-style: none }
+summary::-webkit-details-marker { display: none }
+summary:after { content: '+'; color: var(--purple) }
+details[open] summary:after { content: '−' }
+.info p { color: #575860; font-size: 16px; line-height: 1.65; margin-top: 12px; overflow-wrap: anywhere }
+footer { text-align: center; padding: 26px 0 36px; color: var(--sub); border-top: 1px solid var(--line); font-size: 14px }
+footer a { color: #623fb8 }
+@media (max-width: 850px) {
+  .stage { --pad: 58% }
+  .bar { height: 68px }
+}
+@media (max-width: 640px) {
+  .hero { margin: 33px auto 20px }
+  .hero h1 { font-size: clamp(36px,10.6vw,58px) }
+  .hero em { display: block }
+  .hero p { margin: 15px auto 21px; font-size: 16px; max-width: 405px }
+  .stage { padding: 15px 0 32px }
+  .intro { gap: 13px; margin-bottom: 20px }
+  .actions { gap: 12px }
+  .info { margin: 54px 2% }
+  .utility a { font-size: 13px }
+  .download { font-size: 16px; padding: 13px 18px }
+}
+.github { display: inline-flex; align-items: center; gap: 3px }
+.utility .github .i { width: 14px; height: 14px }
+@media (max-width: 360px) {
+  .utility { gap: 10px }
+  .github .i { display: none }
+}

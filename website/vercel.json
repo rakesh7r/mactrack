@@ -1,0 +1,15 @@
+{
+  "headers": [
+    {
+      "source": "/MacTrack.dmg",
+      "headers": [
+        { "key": "Content-Disposition", "value": "attachment; filename=MacTrack.dmg" },
+        { "key": "Content-Type", "value": "application/x-apple-diskimage" }
+      ]
+    },
+    {
+      "source": "/MacTrack.dmg.sha256",
+      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
+    }
+  ]
+}
