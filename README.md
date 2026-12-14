@@ -2,7 +2,7 @@
 
 Control brightness, volume, and playback from the edges and corners of your MacBook trackpad. Try gestures in Practice mode, then switch to Live to control your Mac.
 
-[Interactive demo](https://mactrack-mac.vercel.app/) · [Download the free DMG](https://mactrack-mac.vercel.app/MacTrack.dmg) · [Gesture and setup guide](MacTrack.md)
+[Interactive demo](https://mactrack-mac.pages.dev/) · [Download the free DMG](https://mactrack-mac.pages.dev/MacTrack.dmg) · [Gesture and setup guide](MacTrack.md)
 
 The downloadable preview requires an Apple silicon MacBook running macOS 14 or later. It is ad hoc signed and has no Apple notarization, so macOS may block it from opening.
 
